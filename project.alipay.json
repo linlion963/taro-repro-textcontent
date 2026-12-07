@@ -1,0 +1,31 @@
+{
+  "miniprogramRoot": "./",
+  "projectname": "taro-repro-textcontent",
+  "description": "最小复现：TaroElement.textContent setter 无限递归",
+  "appid": "2021000000000000",
+  "compileType": "mini",
+  "component2": true,
+  "enableAppxNg": true,
+  "axmlStrictCheck": false,
+  "enableParallelLoader": false,
+  "enableDistFileMinify": false,
+  "enableNodeModuleBabelTransform": false,
+  "nonLoadingIndicator": true,
+  "format": 2,
+  "compileOptions": {
+    "component2": true,
+    "transpile": {
+      "script": {
+        "ignore": []
+      }
+    }
+  },
+  "uploadExclude": [],
+  "assetsInclude": [],
+  "developOptions": {
+    "parallel": false,
+    "minify": false
+  },
+  "pluginResolution": {},
+  "scripts": {}
+}
